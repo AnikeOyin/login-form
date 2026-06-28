@@ -4,13 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-
-<div class="container">
-
-<!-- 
+    <div class="container">
+      <!-- 
 <div class="header-text">
     <h2>Mateza</h2>
     <p>For Car Service</p>
@@ -18,23 +16,26 @@
 
 </div> -->
 
+      <h2>Login</h2>
+      <form id="loginForm">
+        <div class="form-group">
+          <div class="email-form">
+            <label>Enter Email:</label>
+            <input id="email" type="email" placeholder="Enter email" />
+          </div>
 
-    <h2>Login</h2>
-    <form id="loginForm">
-      <div class="form-group">
-        <label>Enter Email:</label>
-        <input id="email" type="email" placeholder="Enter email" />
-        <br />
+          <div class="password-form">
+            <label>Enter Password:</label>
+            <input id="password" type="password" placeholder="password" />
+          </div>
+          <p id="message"></p>
 
-        <label>Enter Password:</label>
-        <input id="password" type="password" placeholder="password" />
-      </div>
-
-      <p id="message"></p>
-
-      <button id="button" class="btn" type="submit" onsubmit="onSubmit()">Login</button>
-    </form>
-</div>
+          <button id="button" class="btn" type="submit" onsubmit="onSubmit()">
+            Login
+          </button>
+        </div>
+      </form>
+    </div>
     <script src="index.js"></script>
   </body>
 </html>
